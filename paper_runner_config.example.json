@@ -1,0 +1,42 @@
+{
+  "exchange_id": "kraken",
+  "market_type": "spot",
+  "timeframe": "1h",
+  "symbols": [
+    "BTC/USDT",
+    "ETH/USDT"
+  ],
+  "poll_seconds": 300,
+  "failure_backoff_max_seconds": 2400,
+  "max_candle_age_seconds": null,
+  "lock_path": "paper_account.json.lock",
+  "candle_limit": 500,
+  "starting_cash": 10000,
+  "account_path": "paper_account.json",
+  "report_dir": "paper_reports",
+  "risk_per_trade_pct": 0.5,
+  "max_leverage": 1,
+  "fee_rate": 0.0006,
+  "risk_reward": 2,
+  "atr_multiplier": 1.5,
+  "confirmation_bars": 3,
+  "limits": {
+    "max_positions": 5,
+    "max_total_risk_pct": 3,
+    "max_gross_exposure_pct": 100,
+    "max_symbol_exposure_pct": 50,
+    "max_daily_loss_pct": 3,
+    "max_directional_correlation": 0.85
+  },
+  "telegram_enabled": false,
+  "max_drawdown_pct": 10.0,
+  "max_consecutive_losses": 4,
+  "risk_guard_max_daily_loss_pct": 3.0,
+  "emergency_stop_file": "PAPER_STOP",
+  "management_break_even_r": 1.0,
+  "management_partial_take_r": 1.5,
+  "management_partial_fraction": 0.5,
+  "management_trailing_atr": 2.0,
+  "execution_mode": "paper_only_no_exchange_orders",
+  "external_demo_api_enabled": false
+}
